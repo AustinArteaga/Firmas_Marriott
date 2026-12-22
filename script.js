@@ -60,11 +60,11 @@ document.addEventListener('DOMContentLoaded', () => {
   <tr>
     <td style="padding:0;">
       <br><br>
-      <img src="https://almacenesmarriott.com/wp-content/uploads/2026/03/firma-2-1.png"
+      <img src="https://www.b2b.grupomarriott.com/web/image/219950?unique=47b065de889b2f9a170877e67a537b22f6c8b176"
            width="367"
            height="auto"
            style="display:block; width:367px; max-width:367px; height:auto; border:0;"
-           alt="Grupo Marriott - 91 años">
+           alt="Grupo Marriott - 92 años">
     </td>
   </tr>
 

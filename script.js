@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
             {email}
           </td>
           <!-- Web: DM Sans Bold -->
-          <td width="130" style="font-size:10pt; font-family:'DM Sans', Arial, sans-serif; color:#5B2D8E; padding:0; margin:0; line-height:10pt;">
+          <td width="130" style="text-align:right; white-space:nowrap; font-size:10pt; font-family:'DM Sans', Arial, sans-serif; color:#5B2D8E; padding:0; margin:0; line-height:10pt;">
             <a href="https://grupomarriott.com" style="color:#5B2D8E; text-decoration:none; font-family:'DM Sans', Arial, sans-serif;">
               <span style="font-weight:700;">grupomarriott</span><span style="font-weight:400;">.com</span>
             </a>
@@ -61,9 +61,9 @@ document.addEventListener('DOMContentLoaded', () => {
     <td style="padding:0;">
       <br><br>
       <img src="https://www.b2b.grupomarriott.com/web/image/219950?unique=47b065de889b2f9a170877e67a537b22f6c8b176"
-           width="367"
+           width="500"
            height="auto"
-           style="display:block; width:367px; max-width:367px; height:auto; border:0;"
+           style="display:block; width:500px; max-width:500px; height:auto; border:0;"
            alt="Grupo Marriott - 92 años">
     </td>
   </tr>

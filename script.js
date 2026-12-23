@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <tr>
     <td style="padding:0;">
       <br><br>
-      <img src="https://www.b2b.grupomarriott.com/web/image/219950?unique=62b7617cb4adccb9943b4bdbe47a3f11986d2d59"
+      <img src="https://www.b2b.grupomarriott.com/web/image/219950?unique=98305fa38db476b022daa67eb45ba8322f4afb5b"
            width="500"
            height="auto"
            style="display:block; width:500px; max-width:500px; height:auto; border:0;"
